@@ -1,0 +1,9 @@
+## Interface: 120100, 120105
+## X-Interface: 120100, 120105
+
+## Title: LFRGossipLib
+## Author: Skarlex
+## Version: 1.0.0
+## Notes: Shared LFR raid data and gossip lookups
+
+LFRGossipLib.lua
