@@ -3,7 +3,9 @@
 
 ## Title: LFRGossipLib
 ## Author: Skarlex
-## Version: 1.1.0
+## Version: 1.1.1
 ## Notes: Shared LFR raid data and gossip lookups
+## IconTexture: Interface\AddOns\LFRGossipLib\core\Media\Textures\Logo
 
 LFRGossipLib.lua
+Init.xml
