@@ -1,3 +1,5 @@
 package-as: LFRGossipLib
 
-manual-changelog: CHANGELOG.md
+manual-changelog:
+    filename: CHANGELOG.md
+    markup-type: markdown
