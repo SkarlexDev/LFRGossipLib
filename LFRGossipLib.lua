@@ -242,7 +242,7 @@ local LFR_DATA = {
                 name = "Hellfire Citadel",
                 wings = {
                     [1] = {
-                        name = "Hellfire Citadel",
+                        name = "Hellbreach",
                         bosses = {
                             { bossName = "Hellfire Assault", index = 1 },
                             { bossName = "Iron Reaver",      index = 2 },
@@ -274,7 +274,7 @@ local LFR_DATA = {
                         }
                     },
                     [5] = {
-                        name = "Archimonde's fall",
+                        name = "The Black Gate",
                         bosses = {
                             { bossName = "Archimonde", index = 13 }
                         }
@@ -646,20 +646,20 @@ local LFR_DATA = {
                 name = "Sepulcher of the First Ones",
                 wings = {
                     [1] = {
+                        name = "Cornerstone of Creation",
+                        bosses = {
+                            { bossName = "Dausegne, the Fallen Oracle",  index = 2 },
+                            { bossName = "Prototype Pantheon",           index = 4 },
+                            { bossName = "Lihuvim, Principal Architect", index = 7 }
+                        }
+                    },
+                    [2] = {
                         name = "Ephemeral Plains",
                         bosses = {
                             { bossName = "Vigilant Guardian",              index = 1 },
                             { bossName = "Skolex, the Insatiable Ravener", index = 5 },
                             { bossName = "Artificer Xy'mox",               index = 3 },
                             { bossName = "Halondrus the Reclaimer",        index = 6 }
-                        }
-                    },
-                    [2] = {
-                        name = "Cornerstone of Creation",
-                        bosses = {
-                            { bossName = "Dausegne, the Fallen Oracle",  index = 2 },
-                            { bossName = "Prototype Pantheon",           index = 4 },
-                            { bossName = "Lihuvim, Principal Architect", index = 7 }
                         }
                     },
                     [3] = {
@@ -679,8 +679,121 @@ local LFR_DATA = {
                 }
             },
         },
+        ["Dragonflight"] = {
+            [2522] = {
+                name = "Vault of the Incarnates",
+                wings = {
+                    [1] = {
+                        name = "The Primal Bulwark",
+                        bosses = {
+                            { bossName = "Eranog", index = 1 },
+                            { bossName = "The Primal Council", index = 3 },
+                            { bossName = "Dathea, Ascended", index = 5 }
+                        }
+                    },
+                    [2] = {
+                        name = "Caverns of Infusion",
+                        bosses = {
+                            { bossName = "Terros", index = 2 },
+                            { bossName = "Sennarth, the Cold Breath", index = 4 },
+                            { bossName = "Kurog Grimtotem", index = 6 }
+                        }
+                    },
+                    [3] = {
+                        name = "Fury of the Storm",
+                        bosses = {
+                            { bossName = "Broodkeeper Diurna", index = 7 },
+                            { bossName = "Raszageth the Storm-Eater", index = 8 }
+                        }
+                    }
+                }
+            },
+            [2569] = {
+                name = "Aberrus, the Shadowed Crucible",
+                wings = {
+                    [1] = {
+                        name = "Discarded Works",
+                        bosses = {
+                            { bossName = "Kazzara, the Hellforged", index = 1 },
+                            { bossName = "The Amalgamation Chamber", index = 2 },
+                            { bossName = "The Forgotten Experiments", index = 3 }
+                        }
+                    },
+                    [2] = {
+                        name = "Fury of Giants",
+                        bosses = {
+                            { bossName = "Assault of the Zaqali", index = 4 },
+                            { bossName = "Rashok, the Elder", index = 5 },
+                            { bossName = "The Vigilant Steward, Zskarn", index = 6 }
+                        }
+                    },
+                    [3] = {
+                        name = "Neltharion's Shadow",
+                        bosses = {
+                            { bossName = "Magmorax", index = 7 },
+                            { bossName = "Echo of Neltharion", index = 8 }
+                        }
+                    },
+                    [4] = {
+                        name = "Edge of the Void",
+                        bosses = {
+                            { bossName = "Scalecommander Sarkareth", index = 9 }
+                        }
+                    }
+                }
+            },
+            [2549] = {
+                name = "Amirdrassil, the Dream's Hope",
+                wings = {
+                    [1] = {
+                        name = "Incarnate's Wake",
+                        bosses = {
+                            { bossName = "Gnarlroot", index = 1 },
+                            { bossName = "Igira the Cruel", index = 2 },
+                            { bossName = "Smolderon", index = 7 }
+                        }
+                    },
+                    [2] = {
+                        name = "Molten Incursion",
+                        bosses = {
+                            { bossName = "Volcoross", index = 3 },
+                            { bossName = "Larodar, Keeper of the Flame", index = 4 }
+                        }
+                    },
+                    [3] = {
+                        name = "Viridian Weave",
+                        bosses = {
+                            { bossName = "Council of Dreams", index = 5 },
+                            { bossName = "Nymue, Weaver of the Cycle", index = 6 }
+                        }
+                    },
+                    [4] = {
+                        name = "Fate of Amirdrassil",
+                        bosses = {
+                            { bossName = "Tindral Sageswift", index = 8 },
+                            { bossName = "Fyrakk the Blazing", index = 9 }
+                        }
+                    }
+                }
+            },
+        },
     }
 
+local WAYPOINT_BY_EXPANSION = {
+    ["Cataclysm"] = { mapID = 74, x = 0.631, y = 0.273, name = "Auridormi" },
+    ["Mists of Pandaria"] = { mapID = 390, x = 0.8316, y = 0.3056, name = "Lorewalker Han" },
+    ["Warlords of Draenor"] = {
+        Alliance = { mapID = 582, x = 0.332, y = 0.415, name = "Seer Kazal" },
+        Horde = { mapID = 590, x = 0.372, y = 0.47, name = "Seer Kazal" },
+    },
+    ["Legion"] = { mapID = 627, x = 0.636, y = 0.556, name = "Archmage Timear" },
+    ["Battle for Azeroth"] = {
+        Alliance = { mapID = 1161, x = 0.7421, y = 0.1353, name = "Kiku" },
+        Horde = { mapID = 1165, x = 0.6862, y = 0.3027, name = "Eppu" },
+    },
+    ["Shadowlands"] = { mapID = 1670, x = 0.414, y = 0.7141, name = "Ta'elfar" },
+    ["Dragonflight"] = { mapID = 2112, x = 0.585, y = 0.354, name = "Luka Ferad" },
+}
 local GOSSIP_DATA = {
         ["80675"] = { -- Cata
             [42612] = { raidID = 967, wingID = 1 },
@@ -778,6 +891,19 @@ local GOSSIP_DATA = {
             [110029] = { raidID = 2481, wingID = 2 },
             [110028] = { raidID = 2481, wingID = 3 },
             [110027] = { raidID = 2481, wingID = 4 }
+        },
+        ["262873"] = { -- Dragonflight
+            [139380] = { raidID = 2522, wingID = 1 },
+            [139392] = { raidID = 2522, wingID = 2 },
+            [139391] = { raidID = 2522, wingID = 3 },
+            [139390] = { raidID = 2569, wingID = 1 },
+            [139389] = { raidID = 2569, wingID = 2 },
+            [139388] = { raidID = 2569, wingID = 3 },
+            [139387] = { raidID = 2569, wingID = 4 },
+            [139386] = { raidID = 2549, wingID = 1 },
+            [139385] = { raidID = 2549, wingID = 2 },
+            [139384] = { raidID = 2549, wingID = 3 },
+            [139383] = { raidID = 2549, wingID = 4 }
         }
     }
 
@@ -785,6 +911,20 @@ function LFRGossipLib:InitLFRData(addon)
     assert(type(addon) == "table" and type(addon.db) == "table",
         "LFRGossipLib:InitLFRData expects an addon with a database")
     addon.db.lfrData = CopyTable(LFR_DATA)
+
+    for expansionName, raids in pairs(addon.db.lfrData) do
+        local waypoint = WAYPOINT_BY_EXPANSION[expansionName]
+        if waypoint then
+            for _, raid in pairs(raids) do
+                if waypoint.mapID then
+                    raid.waypoint = CopyTable(waypoint)
+                else
+                    local faction = UnitFactionGroup("player")
+                    raid.waypoint = CopyTable(waypoint[faction] or waypoint.Alliance)
+                end
+            end
+        end
+    end
 end
 
 function LFRGossipLib:InitLFRGossipData(addon)

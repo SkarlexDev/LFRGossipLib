@@ -4,7 +4,7 @@ LFRGossipLib is a standalone World of Warcraft addon that provides shared Lookin
 
 ## API
 
-- `LFRGossipLib:InitLFRData(addon)` copies the raid catalog into `addon.db.lfrData`.
+- `LFRGossipLib:InitLFRData(addon)` copies the raid catalog and expansion waypoints into `addon.db.lfrData`.
 - `LFRGossipLib:InitLFRGossipData(addon)` copies the NPC and gossip-option mappings into `addon.db.gossipData`.
 - `LFRGossipLib:GetLFRRaid(addon, raidID)` finds a raid in the consumer's initialized catalog.
 

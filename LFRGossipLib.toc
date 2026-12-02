@@ -3,7 +3,7 @@
 
 ## Title: LFRGossipLib
 ## Author: Skarlex
-## Version: 1.0.0
+## Version: 1.1.0
 ## Notes: Shared LFR raid data and gossip lookups
 
 LFRGossipLib.lua
