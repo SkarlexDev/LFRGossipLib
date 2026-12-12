@@ -1,3 +1,12 @@
 <Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-	<Script file="core/Data/LFRGossipData.lua"/>
+	<Script file="core/Data/LFRData_Cataclysm.lua"/>
+	<Script file="core/Data/LFRData_MistsOfPandaria.lua"/>
+	<Script file="core/Data/LFRData_WarlordsOfDraenor.lua"/>
+	<Script file="core/Data/LFRData_Legion.lua"/>
+	<Script file="core/Data/LFRData_BattleForAzeroth.lua"/>
+	<Script file="core/Data/LFRData_Shadowlands.lua"/>
+	<Script file="core/Data/LFRData_Dragonflight.lua"/>
+	<Script file="core/Data/Waypoints.lua"/>
+	<Script file="core/Data/GossipData.lua"/>
+	<Script file="core/Data/LFRGossipInit.lua"/>
 </Ui>
