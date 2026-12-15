@@ -1,9 +1,8 @@
-## Interface: 120100, 120105
-## X-Interface: 120100, 120105
+## Interface: 120107, 120200
 
 ## Title: LFRGossipLib
 ## Author: Skarlex
-## Version: 1.1.3
+## Version: 1.1.4
 ## Notes: Shared LFR raid data and gossip lookups
 ## IconTexture: Interface\AddOns\LFRGossipLib\core\Media\Textures\Logo
 
